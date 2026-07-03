@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Каталог автомобілів | AutoDrive</title>
+
+    <meta name="description"
+          content="Каталог автомобілів AutoDrive">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="css/reset.css">
+
+    <link rel="stylesheet"
+          href="css/katalog.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="container header__container">
+
+        <a href="index.html"
+           class="logo">
+
+            <span class="logo__white">AUTO</span>
+            <span class="logo__yellow">DRIVE</span>
+
+        </a>
+
+        <nav class="header__nav">
+
+            <a href="index.html">
+                Головна
+            </a>
+
+            <a href="katalog.html"
+               class="active">
+                Каталог
+            </a>
+
+            <a href="#">
+                Послуги
+            </a>
+
+            <a href="#">
+                Про нас
+            </a>
+
+            <a href="#">
+                Контакти
+            </a>
+
+        </nav>
+
+        <div class="header__actions">
+
+            <a href="tel:+380000000000"
+               class="header__phone">
+
+                +380 (00) 000-00-00
+
+            </a>
+
+            <button class="header__button">
+
+                Замовити дзвінок
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+<main>
+
+<section class="catalog-hero">
+
+    <div class="container">
+
+        <div class="catalog-hero__content">
+
+            <div class="catalog-hero__left">
+
+                <span class="catalog-hero__subtitle">
+
+                    PREMIUM AUTO MARKET
+
+                </span>
+
+                <h1>
+
+                    Каталог автомобілів
+
+                </h1>
+
+                <p>
+
+                    Знайдіть автомобіль своєї мрії серед сотень
+                    перевірених пропозицій.
+
+                </p>
+
+                <div class="catalog-hero__buttons">
+
+                    <a href="#catalog"
+                       class="hero-btn hero-btn--yellow">
+
+                        Переглянути авто
+
+                    </a>
+
+                    <a href="#"
+                       class="hero-btn hero-btn--dark">
+
+                        Зв'язатися
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="catalog-hero__right">
+
+                <div class="stat">
+
+                    <h2>500+</h2>
+
+                    <p>Автомобілів</p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h2>15</h2>
+
+                    <p>Брендів</p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h2>98%</h2>
+
+                    <p>Задоволених клієнтів</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ========================= -->
+<!-- Search -->
+<!-- ========================= -->
+
+<section class="catalog-search">
+
+    <div class="container">
+
+        <div class="catalog-search__box">
+
+            <div class="catalog-search__header">
+
+                <h2>Знайти автомобіль</h2>
+
+                <p>
+                    Оберіть потрібні параметри та знайдіть ідеальне авто.
+                </p>
+
+            </div>
+
+            <form class="catalog-search__grid">
+
+                <div class="field">
+
+                    <label for="make-select">
+                        Марка
+                    </label>
+
+                    <select id="make-select">
+
+                        <option value="">
+                            Усі марки
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="model-select">
+                        Модель
+                    </label>
+
+                    <select id="model-select">
+
+                        <option value="">
+                            Усі моделі
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="fuel-select">
+                        Паливо
+                    </label>
+
+                    <select id="fuel-select">
+
+                        <option value="">
+                            Будь-яке
+                        </option>
+
+                        <option value="gasoline">
+                            Бензин
+                        </option>
+
+                        <option value="diesel">
+                            Дизель
+                        </option>
+
+                        <option value="hybrid">
+                            Гібрид
+                        </option>
+
+                        <option value="electric">
+                            Електро
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="transmission-select">
+                        Коробка
+                    </label>
+
+                    <select id="transmission-select">
+
+                        <option value="">
+                            Будь-яка
+                        </option>
+
+                        <option value="automatic">
+                            Автомат
+                        </option>
+
+                        <option value="manual">
+                            Механіка
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="year-select">
+                        Рік
+                    </label>
+
+                    <select id="year-select">
+
+                        <option value="">
+                            Будь-який
+                        </option>
+
+                        <option>2025</option>
+                        <option>2024</option>
+                        <option>2023</option>
+                        <option>2022</option>
+                        <option>2021</option>
+                        <option>2020</option>
+
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="price-select">
+                        Ціна
+                    </label>
+
+                    <select id="price-select">
+
+                        <option value="">
+                            Будь-яка
+                        </option>
+
+                        <option value="20000">
+                            до $20 000
+                        </option>
+
+                        <option value="30000">
+                            до $30 000
+                        </option>
+
+                        <option value="50000">
+                            до $50 000
+                        </option>
+
+                        <option value="100000">
+                            понад $50 000
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="sort-select">
+                        Сортування
+                    </label>
+
+                    <select id="sort-select">
+
+                        <option value="default">
+                            За замовчуванням
+                        </option>
+
+                        <option value="price-asc">
+                            Ціна ↑
+                        </option>
+
+                        <option value="price-desc">
+                            Ціна ↓
+                        </option>
+
+                        <option value="year-desc">
+                            Новіші
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <button
+                    class="catalog-search__button"
+                    type="submit">
+
+                    🔍 Знайти автомобіль
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ========================= -->
+<!-- Catalog -->
+<!-- ========================= -->
+
+<section class="catalog" id="catalog">
+
+    <div class="container">
+
+        <div class="catalog__wrapper">
+
+            <!-- Sidebar -->
+
+            <aside class="catalog__sidebar">
+
+                <div class="sidebar-card">
+
+                    <h3>Фільтри</h3>
+
+                    <div class="sidebar-group">
+
+                        <label for="sidebar-brand">
+
+                            Марка
+
+                        </label>
+
+                        <select id="sidebar-brand">
+
+                            <option value="">Усі марки</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="sidebar-group">
+
+                        <label for="sidebar-fuel">
+
+                            Паливо
+
+                        </label>
+
+                        <select id="sidebar-fuel">
+
+                            <option value="">Будь-яке</option>
+                            <option value="gasoline">Бензин</option>
+                            <option value="diesel">Дизель</option>
+                            <option value="hybrid">Гібрид</option>
+                            <option value="electric">Електро</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="sidebar-group">
+
+                        <label>
+
+                            Максимальна ціна
+
+                        </label>
+
+                        <input
+                            type="range"
+                            id="price-range"
+                            min="10000"
+                            max="100000"
+                            value="100000">
+
+                        <span id="price-value">
+
+                            $100 000
+
+                        </span>
+
+                    </div>
+
+                    <div class="sidebar-group">
+
+                        <label>
+
+                            Рік випуску
+
+                        </label>
+
+                        <input
+                            type="range"
+                            id="year-range"
+                            min="2018"
+                            max="2026"
+                            value="2026">
+
+                        <span id="year-value">
+
+                            2026
+
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="sidebar-btn"
+                        id="reset-filters">
+
+                        Очистити фільтри
+
+                    </button>
+
+                </div>
+
+            </aside>
+
+            <!-- Content -->
+
+            <section class="catalog__content">
+
+                <div class="catalog__top">
+
+                    <div>
+
+                        <h2>
+
+                            Доступні автомобілі
+
+                        </h2>
+
+                        <p id="cars-count">
+
+                            Завантаження...
+
+                        </p>
+
+                    </div>
+
+                    <div class="catalog-view">
+
+                        <button class="active">
+
+                            ⬛
+
+                        </button>
+
+                        <button>
+
+                            ☰
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- JS -->
+
+                <div
+                    id="grid"
+                    class="catalog__grid">
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Templates -->
+<!-- ========================= -->
+
+<template id="card-template">
+
+    <article class="car-card">
+
+        <div class="car-card__image">
+
+            <img
+                class="car-card__img image"
+                src=""
+                alt="Автомобіль">
+
+            <span class="car-card__badge fuel-tag">
+
+                TOP
+
+            </span>
+
+            <button class="car-card__favorite">
+
+                ♥
+
+            </button>
+
+        </div>
+
+        <div class="car-card__content">
+
+            <div class="car-card__header">
+
+                <h3 class="car-card__title car-name">
+
+                    BMW X5
+
+                </h3>
+
+                <span class="plate">
+
+                    AA0000AA
+
+                </span>
+
+            </div>
+
+            <p class="car-card__price price">
+
+                $45 000
+
+            </p>
+
+            <div class="car-card__specs">
+
+                <span class="year-value">
+
+                    2024
+
+                </span>
+
+                <span class="transmission-value">
+
+                    Автомат
+
+                </span>
+
+                <span class="mileage-value">
+
+                    30 000 км
+
+                </span>
+
+                <span class="engine-value">
+
+                    2.0 Turbo
+
+                </span>
+
+            </div>
+
+            <a class="photo-credit" target="_blank"></a>
+
+            <button class="car-card__button">
+
+                Детальніше
+
+            </button>
+
+        </div>
+
+    </article>
+
+</template>
+
+<!-- ========================= -->
+
+<template id="skeleton-template">
+
+    <div class="car-card skeleton">
+
+        <div class="skeleton-image"></div>
+
+        <div class="skeleton-title"></div>
+
+        <div class="skeleton-text"></div>
+
+        <div class="skeleton-text"></div>
+
+        <div class="skeleton-text"></div>
+
+    </div>
+
+</template>
+
+<!-- ========================= -->
+
+<template id="empty-template">
+
+    <div class="catalog-empty">
+
+        <h2>
+
+            Автомобілів не знайдено
+
+        </h2>
+
+        <p>
+
+            Спробуйте змінити параметри пошуку.
+
+        </p>
+
+    </div>
+
+</template>
+
+<!-- ================================= -->
+<!-- Footer -->
+<!-- ================================= -->
+
+<footer class="footer">
+    <div class="footer__container">
+        <div class="footer__brand">
+            <a href="#" class="footer__logo">AUTO<span>DRIVE</span></a>
+            <p>Автосалон і сервісний центр</p>
+            <div class="footer__socials">
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Instagram">◎</a>
+                <a href="#" aria-label="YouTube">▶</a>
+            </div>
+        </div>
+
+        <nav class="footer__nav">
+            <h3>Навігація</h3>
+            <a href="#">Головна</a>
+            <a href="#catalog">Каталог авто</a>
+            <a href="#services">Послуги</a>
+            <a href="#promo">Акції</a>
+        </nav>
+
+        <nav class="footer__nav">
+            <h3>Компанія</h3>
+            <a href="#">Про нас</a>
+            <a href="#">Блог</a>
+            <a href="#">Новини</a>
+            <a href="#">Контакти</a>
+        </nav>
+
+        <nav class="footer__nav">
+            <h3>Послуги</h3>
+            <a href="#services">Технічне обслуговування</a>
+            <a href="#services">Ремонт авто</a>
+            <a href="#services">Діагностика</a>
+            <a href="#services">Допомога на дорозі</a>
+        </nav>
+
+        <form class="footer__subscribe">
+            <h3>Підписуйтесь на новини</h3>
+            <p>Отримуйте найкращі пропозиції та корисні поради.</p>
+            <label>
+                <span>Email</span>
+                <input type="email" placeholder="Ваш email">
+            </label>
+            <button type="submit" aria-label="Підписатися">→</button>
+        </form>
+    </div>
+</footer>
+
+</main>
+
+<script src="js/katalog.js"></script>
+
+</body>
+</html>
